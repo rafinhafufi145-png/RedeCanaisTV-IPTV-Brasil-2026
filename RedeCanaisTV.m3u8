@@ -65,6 +65,8 @@ http://79.127.238.228:14455/VIVA
 
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://kommodo.ai/i/OTm7JClV71v4eWMsDj7e",Discovery Kids HD
 http://138.204.86.4:8080/DISCOVERY_KIDS_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/cartoonito.png",Boomerang HD
+http://138.204.86.4:8080/BOOMERANG_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/nickelodeon.png",Nickelodeon HD
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/gloob.png",Gloob HD
@@ -75,6 +77,22 @@ http://138.204.86.4:8080/CARTOON_HD/index.m3u8
 http://170.83.16.50:80/TOONCAST/index.m3u8
 #EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Channel HD
 http://138.204.86.4:8080/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png",Discovery Science HD
+http://138.204.86.4:8080/DISCOVERY_SCIENCE_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png",Discovery Theater HD
+http://138.204.86.4:8080/DISCOVERY_THEATER_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Turbo HD
+http://138.204.86.4:8080/DISCOVERY_TURBO_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/tlc.png",TLC HD
+http://138.204.86.4:8080/TLC_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoveryhh.png",Discovery Home & Health HD
+http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/animalplanet.png",Animal Planet HD
+http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Home & Health HD
+http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
+#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",ID
+http://138.204.86.4:8080/ID_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: FILMES E SÉRIES" tvg-logo="https://img.faz-o-eli.online/tcm.png",TCM
 http://138.204.86.4:8080/TCM_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: FILMES E SÉRIES" tvg-logo="https://img.faz-o-eli.online/sonychannel.png",Sony Channel HD
@@ -92,3 +110,12 @@ http://79.127.238.228:14157/PremiereClubes?network-caching=3000000
 #EXTINF:-1 group-title="CANAIS: PREMIERE" tvg-logo="https://img.faz-o-eli.online/premiere.png",Premiere 3 HD
 
 #EXTINF:-1 group-title="CANAIS: PREMIERE" tvg-logo="https://img.faz-o-eli.online/premiere.png",Premiere 4 HD
+
+#EXTINF:-1 group-title="CANAIS: HBO" tvg-logo="https://img.faz-o-Eli.online/hbo.png",HBO
+http://138.204.86.4:8080/HBO/index.m3u8
+#EXTINF:-1 group-title="CANAIS: HBO" tvg-logo="https://img.faz-o-Eli.online/hbo.png",HBO 2
+http://138.204.86.4:8080/HBO2/index.m3u8
+#EXTINF:-1 group-title="CANAIS: HBO" tvg-logo="https://img.faz-o-Eli.online/hbo.png",HBO Family
+http://138.204.86.4:8080/HBO_FAMILY/index.m3u8
+#EXTINF:-1 group-title="CANAIS: FIPMES E SÉRIES" tvg-logo="https://img.faz-o-Eli.online/cinemax.png",Cinemax
+http://138.204.86.4:8080/CINEMAX/index.m3u8
