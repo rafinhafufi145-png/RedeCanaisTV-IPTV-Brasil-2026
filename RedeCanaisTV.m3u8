@@ -22,7 +22,7 @@ http://138.204.86.4:8080/TV_APARECIDA_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/globo.png",Globo RJ HD
 http://138.204.86.4:8080/GLOBO_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://kommodo.ai/i/ZjFTrRZo2dSfCGGpYv9h",Globo Belo Horizonte HD
-
+http://acaidopt.org:80/3llohwk4g9/kwf099q30o/1168938.ts?network-caching=3000000
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/band.png",Band HD
 http://138.204.86.4:8080/BAND_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/cnt.png",CNT
@@ -39,7 +39,7 @@ http://186.219.52.187:80/pai_eterno/index.m3u8
 http://138.204.86.4:8080/RECORD_NEWS_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/tvbrasil.png",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://kommodo.ai/i/toiUsD702B7u8VaCJFs3",Canal Gov HD
+#EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://kommodo.ai/i/toiUsD702B7u8VaCJFs3",NBR
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/novotempo.png",Novo Tempo
 http://186.219.52.187:80/novo_tempo/index.m3u8
@@ -70,7 +70,7 @@ http://138.204.86.4:8080/BOOMERANG_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/nickelodeon.png",Nickelodeon HD
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/gloob.png",Gloob HD
-
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8888.ts?network-caching=3000000
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/cartoonnetwork.png",Cartoon Network HD
 http://138.204.86.4:8080/CARTOON_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/tooncast.png",Tooncast
@@ -89,8 +89,6 @@ http://138.204.86.4:8080/TLC_HD/index.m3u8
 http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
 #EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/animalplanet.png",Animal Planet HD
 http://138.204.86.4:8080/ANIMAL_PLANET_HD/index.m3u8
-#EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Home & Health HD
-http://170.83.16.50/DISCOVERY_HOME_HEALTH/index.m3u8
 #EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",ID
 http://138.204.86.4:8080/ID_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: FILMES E SÉRIES" tvg-logo="https://img.faz-o-eli.online/tcm.png",TCM
