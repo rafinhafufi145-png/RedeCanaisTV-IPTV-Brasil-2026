@@ -74,7 +74,7 @@ http://governosptx.org:80/3llohwk4g9/kwf099q30o/8888.ts?network-caching=3000000
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/cartoonnetwork.png",Cartoon Network HD
 http://138.204.86.4:8080/CARTOON_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: INFANTIS" tvg-logo="https://img.faz-o-eli.online/tooncast.png",Tooncast
-http://170.83.16.50:80/TOONCAST/index.m3u8
+http://138.204.86.4:8080/TOONCAST/index.m3u8
 #EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png",Discovery Channel HD
 http://138.204.86.4:8080/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: DISCOVERY" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png",Discovery Science HD
