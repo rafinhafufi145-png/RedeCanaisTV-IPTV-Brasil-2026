@@ -9,7 +9,7 @@ http://138.204.86.4:8080/TV_CULTURA_HD/index.m3u8
 http://138.204.86.4:8080/RIT/index.m3u8
 #EXTINF:-1 group-title="CANAIS: ABERTOS" tvg-logo="https://img.faz-o-eli.online/redevida.png",Rede Vida HD
 http://138.204.86.4:8080/REDE_VIDA_HD/index.m3u8
-#EXTINF:-1 group-title="CANAIS: RECORD" tvg-logo="https://img.faz-o-eli.online/record.png",RecordTV Rio HD
+#EXTINF:-1 group-title="CANAIS: RECORD" tvg-logo="https://img.faz-o-eli.online/record.png",Record TV Rio HD
 http://138.204.86.4:8080/RECORD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: RECORD" tvg-logo="https://img.faz-o-eli.online/record.png",Record TV Minas HD
 http://acaidopt.org:80/3llohwk4g9/kwf099q30o/9055.ts
