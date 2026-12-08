@@ -1,5 +1,7 @@
+
 <?xml version="1.0" encoding="UTC-3"?>
-<tv>
+<tv source-info-name="EPG Nick">
+
   <channel id="nick">
     <display-name>Nick</display-name>
   </channel>
@@ -7,104 +9,133 @@
     <display-name>Nick HD</display-name>
   </channel>
 
-  <programme start="20261208000000 -0300" stop="20261208014000 -0300" channel="nick">
-    <title>Bob Esponja (Reprise)</title>
-    <desc>Bob Esponja - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208014000 -0300" stop="20261208025500 -0300" channel="nick">
-    <title>O Show do Patrick Estrela (Reprise)</title>
-    <desc>O Show do Patrick Estrela - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208025500 -0300" stop="20261208041000 -0300" channel="nick">
-    <title>Kamp Koral (Reprise)</title>
-    <desc>Kamp Koral - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208041000 -0300" stop="20261208050000 -0300" channel="nick">
-    <title>Henry Danger (Reprise)</title>
-    <desc>Henry Danger - Reprise.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208050000 -0300" stop="20261208055000 -0300" channel="nick">
-    <title>The Thundermans (Reprise)</title>
-    <desc>The Thundermans - Reprise.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208055000 -0300" stop="20261208073000 -0300" channel="nick">
-    <title>The Loud House (Reprise)</title>
-    <desc>The Loud House - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208073000 -0300" stop="20261208082000 -0300" channel="nick">
-    <title>Os Casagrandes (Reprise)</title>
-    <desc>Os Casagrandes - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208082000 -0300" stop="20261208100000 -0300" channel="nick">
-    <title>Os Padrinhos Mágicos (Reprise)</title>
-    <desc>Os Padrinhos Mágicos - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208100000 -0300" stop="20261208105000 -0300" channel="nick">
-    <title>Bob Esponja (Reprise)</title>
-    <desc>Bob Esponja - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208105000 -0300" stop="20261208120000 -0300" channel="nick">
-    <title>Kamp Koral (Reprise)</title>
-    <desc>Kamp Koral - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
+  <!-- BOB ESPONJA -->
   <programme start="20261208120000 -0300" stop="20261208134000 -0300" channel="nick">
     <title>Bob Esponja</title>
-    <desc>Bob Esponja.</desc>
+    <desc>Bob Esponja vive aventuras na Fenda do Biquíni com Patrick, Lula Molusco e seus amigos.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/bob-esponja.jpg"/>
   </programme>
+
+  <!-- O SHOW DO PATRICK ESTRELA -->
   <programme start="20261208134000 -0300" stop="20261208145500 -0300" channel="nick">
     <title>O Show do Patrick Estrela</title>
-    <desc>O Show do Patrick Estrela.</desc>
+    <desc>Patrick Estrela apresenta seu próprio programa e vive aventuras com sua família.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/patrick.jpg"/>
   </programme>
+
+  <!-- KAMP KORAL -->
   <programme start="20261208145500 -0300" stop="20261208161000 -0300" channel="nick">
     <title>Kamp Koral</title>
-    <desc>Kamp Koral.</desc>
+    <desc>Bob Esponja e seus amigos vivem aventuras no acampamento de verão.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/kamp-koral.jpg"/>
   </programme>
+
+  <!-- HENRY DANGER -->
   <programme start="20261208161000 -0300" stop="20261208170000 -0300" channel="nick">
     <title>Henry Danger</title>
-    <desc>Henry Danger.</desc>
+    <desc>Henry Hart se torna Kid Danger e ajuda o Capitão Man a combater o crime.</desc>
     <category>Série</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/henry-danger.jpg"/>
   </programme>
+
+  <!-- THE THUNDERMANS -->
   <programme start="20261208170000 -0300" stop="20261208175000 -0300" channel="nick">
     <title>The Thundermans</title>
-    <desc>The Thundermans.</desc>
+    <desc>Phoebe e Max vivem aventuras em uma família de super-heróis.</desc>
     <category>Série</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/the-thundermans.jpg"/>
   </programme>
+
+  <!-- THE LOUD HOUSE -->
   <programme start="20261208175000 -0300" stop="20261208193000 -0300" channel="nick">
     <title>The Loud House</title>
-    <desc>The Loud House.</desc>
+    <desc>Lincoln Loud enfrenta aventuras e confusões com suas dez irmãs.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/the-loud-house.jpg"/>
   </programme>
+
+  <!-- OS CASAGRANDES -->
   <programme start="20261208193000 -0300" stop="20261208202000 -0300" channel="nick">
     <title>Os Casagrandes</title>
-    <desc>Os Casagrandes.</desc>
+    <desc>Ronnie Anne e sua família vivem aventuras em Great Lakes City.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/os-casagrandes.jpg"/>
   </programme>
+
+  <!-- OS PADRINHOS MÁGICOS -->
   <programme start="20261208202000 -0300" stop="20261208220000 -0300" channel="nick">
     <title>Os Padrinhos Mágicos</title>
-    <desc>Os Padrinhos Mágicos.</desc>
+    <desc>Timmy Turner vive aventuras com seus padrinhos mágicos Cosmo e Wanda.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/padrinhos-magicos.jpg"/>
   </programme>
-  <programme start="20261208220000 -0300" stop="20261208225000 -0300" channel="nick">
+
+  <!-- REPRISES: LOGOTIPO NICK -->
+  <programme start="20261208000000 -0300" stop="20261208014000 -0300" channel="nick">
+    <title>Bob Esponja (Reprise)</title>
+    <desc>Reprise da animação Bob Esponja.</desc>
+    <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/nick-logo.jpg"/>
+  </programme>
+
+  <!-- NICK HD: PROGRAMAÇÃO PRINCIPAL -->
+  <programme start="20261208120000 -0300" stop="20261208134000 -0300" channel="nickhd">
     <title>Bob Esponja</title>
-    <desc>Bob Esponja.</desc>
+    <desc>Bob Esponja vive aventuras na Fenda do Biquíni com Patrick e seus amigos.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/bob-esponja.jpg"/>
   </programme>
-  <programme start="20261208225000 -0300" stop="20261208235900 -0300" channel="nick">
+
+  <programme start="20261208134000 -0300" stop="20261208145500 -0300" channel="nickhd">
+    <title>O Show do Patrick Estrela</title>
+    <desc>Patrick Estrela apresenta seu próprio programa.</desc>
+    <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/patrick.jpg"/>
+  </programme>
+
+  <programme start="20261208145500 -0300" stop="20261208161000 -0300" channel="nickhd">
     <title>Kamp Koral</title>
-    <desc>Kamp Koral.</desc>
+    <desc>Bob Esponja e seus amigos no acampamento de verão.</desc>
     <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/kamp-koral.jpg"/>
   </programme>
+
+  <programme start="20261208161000 -0300" stop="20261208170000 -0300" channel="nickhd">
+    <title>Henry Danger</title>
+    <desc>Henry Hart e suas aventuras como Kid Danger.</desc>
+    <category>Série</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/henry-danger.jpg"/>
+  </programme>
+
+  <programme start="20261208170000 -0300" stop="20261208175000 -0300" channel="nickhd">
+    <title>The Thundermans</title>
+    <desc>Uma família de super-heróis cheia de aventuras.</desc>
+    <category>Série</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/the-thundermans.jpg"/>
+  </programme>
+
+  <programme start="20261208175000 -0300" stop="20261208193000 -0300" channel="nickhd">
+    <title>The Loud House</title>
+    <desc>Lincoln Loud e suas dez irmãs vivem aventuras em família.</desc>
+    <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/the-loud-house.jpg"/>
+  </programme>
+
+  <programme start="20261208193000 -0300" stop="20261208202000 -0300" channel="nickhd">
+    <title>Os Casagrandes</title>
+    <desc>Ronnie Anne e sua família em Great Lakes City.</desc>
+    <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/os-casagrandes.jpg"/>
+  </programme>
+
+  <programme start="20261208202000 -0300" stop="20261208220000 -0300" channel="nickhd">
+    <title>Os Padrinhos Mágicos</title>
+    <desc>Timmy Turner e seus padrinhos Cosmo e Wanda.</desc>
+    <category>Infantil</category>
+    <icon src="https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/epg-images/padrinhos-magicos.jpg"/>
+  </programme>
+
 </tv>
