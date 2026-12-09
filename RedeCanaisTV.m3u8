@@ -29,8 +29,10 @@ https://cdndirector.dailymotion.com/cdn/live/video/x8u8n0m.m3u8?sec=d-ORRZYNMd_o
 http://138.204.86.4:8080/TV_APARECIDA_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: GLOBO" tvg-logo="https://img.faz-o-eli.online/globo.png",Globo RJ HD
 http://138.204.86.4:8080/GLOBO_HD/index.m3u8
+#EXTINF:-1 group-title="CANAIS: GLOBO" tvg-logo="https://img.faz-o-eli.online/globo.png",GloboEPTVCampinas.br HD
+http://45.185.15.154:9080/stream/13/index.m3u8?network-caching=3000000
 #EXTINF:-1 group-title="CANAIS: GLOBO" tvg-logo="https://kommodo.ai/i/ZjFTrRZo2dSfCGGpYv9h",Globo Belo Horizonte HD
-http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168940.ts?network-caching=3000000
+
 #EXTINF:-1 group-title="CANAIS: BAND" tvg-logo="https://img.faz-o-eli.online/band.png",Band HD
 http://138.204.86.4:8080/BAND_HD/index.m3u8
 #EXTINF:-1 group-title="CANAIS: BAND" tvg-logo="https://img.faz-o-eli.online/band.png",Band Belém HD
