@@ -1,110 +1,26 @@
-<?xml version="1.0" encoding="UTC-3"?>
-<tv>
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="EPG Nick 700 dias">
+
   <channel id="nick">
     <display-name>Nick</display-name>
   </channel>
+
   <channel id="nickhd">
     <display-name>Nick HD</display-name>
   </channel>
 
-  <programme start="20261208000000 -0300" stop="20261208014000 -0300" channel="nick">
-    <title>Bob Esponja (Reprise)</title>
-    <desc>Bob Esponja - Reprise.</desc>
-    <category>Infantil</category>
+  <programme start="20261209000000 -0300" stop="20261209014000 -0300" channel="nick">
+    <title lang="pt">Bob Esponja (Reprise)</title>
+    <desc lang="pt">Bob Esponja vive aventuras na Fenda do Biquini com Patrick e seus amigos.</desc>
+    <category lang="pt">Infantil</category>
+    <icon src="https://image.tmdb.org/t/p/original/bFhdL2H7n7WDh1YdDvgxKYUtIJM.jpg"/>
   </programme>
-  <programme start="20261208014000 -0300" stop="20261208025500 -0300" channel="nick">
-    <title>O Show do Patrick Estrela (Reprise)</title>
-    <desc>O Show do Patrick Estrela - Reprise.</desc>
-    <category>Infantil</category>
+
+  <programme start="20261209014000 -0300" stop="20261209025500 -0300" channel="nick">
+    <title lang="pt">O Show do Patrick Estrela (Reprise)</title>
+    <desc lang="pt">Patrick Estrela apresenta seu proprio programa de variedades.</desc>
+    <category lang="pt">Infantil</category>
+    <icon src="https://d32qys9a6wm9no.cloudfront.net/images/tvs/poster/1d/a63fdecbf06aa697ca01df9e9bf8d29e_original.jpg?t=1726525477"/>
   </programme>
-  <programme start="20261208025500 -0300" stop="20261208041000 -0300" channel="nick">
-    <title>Kamp Koral (Reprise)</title>
-    <desc>Kamp Koral - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208041000 -0300" stop="20261208050000 -0300" channel="nick">
-    <title>Henry Danger (Reprise)</title>
-    <desc>Henry Danger - Reprise.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208050000 -0300" stop="20261208055000 -0300" channel="nick">
-    <title>The Thundermans (Reprise)</title>
-    <desc>The Thundermans - Reprise.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208055000 -0300" stop="20261208073000 -0300" channel="nick">
-    <title>The Loud House (Reprise)</title>
-    <desc>The Loud House - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208073000 -0300" stop="20261208082000 -0300" channel="nick">
-    <title>Os Casagrandes (Reprise)</title>
-    <desc>Os Casagrandes - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208082000 -0300" stop="20261208100000 -0300" channel="nick">
-    <title>Os Padrinhos Mágicos (Reprise)</title>
-    <desc>Os Padrinhos Mágicos - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208100000 -0300" stop="20261208105000 -0300" channel="nick">
-    <title>Bob Esponja (Reprise)</title>
-    <desc>Bob Esponja - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208105000 -0300" stop="20261208120000 -0300" channel="nick">
-    <title>Kamp Koral (Reprise)</title>
-    <desc>Kamp Koral - Reprise.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208120000 -0300" stop="20261208134000 -0300" channel="nick">
-    <title>Bob Esponja</title>
-    <desc>Bob Esponja.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208134000 -0300" stop="20261208145500 -0300" channel="nick">
-    <title>O Show do Patrick Estrela</title>
-    <desc>O Show do Patrick Estrela.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208145500 -0300" stop="20261208161000 -0300" channel="nick">
-    <title>Kamp Koral</title>
-    <desc>Kamp Koral.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208161000 -0300" stop="20261208170000 -0300" channel="nick">
-    <title>Henry Danger</title>
-    <desc>Henry Danger.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208170000 -0300" stop="20261208175000 -0300" channel="nick">
-    <title>The Thundermans</title>
-    <desc>The Thundermans.</desc>
-    <category>Série</category>
-  </programme>
-  <programme start="20261208175000 -0300" stop="20261208193000 -0300" channel="nick">
-    <title>The Loud House</title>
-    <desc>The Loud House.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208193000 -0300" stop="20261208202000 -0300" channel="nick">
-    <title>Os Casagrandes</title>
-    <desc>Os Casagrandes.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208202000 -0300" stop="20261208220000 -0300" channel="nick">
-    <title>Os Padrinhos Mágicos</title>
-    <desc>Os Padrinhos Mágicos.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208220000 -0300" stop="20261208225000 -0300" channel="nick">
-    <title>Bob Esponja</title>
-    <desc>Bob Esponja.</desc>
-    <category>Infantil</category>
-  </programme>
-  <programme start="20261208225000 -0300" stop="20261208235900 -0300" channel="nick">
-    <title>Kamp Koral</title>
-    <desc>Kamp Koral.</desc>
-    <category>Infantil</category>
-  </programme>
+
 </tv>
