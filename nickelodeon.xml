@@ -4,62 +4,97 @@ from zoneinfo import ZoneInfo
 import xml.etree.ElementTree as ET
 
 FUSO = ZoneInfo("America/Sao_Paulo")
-INICIO = date(2026, 12, 9)
-FIM = date(2028, 12, 9)  # incluído
+DATA_INICIAL = date(2026, 12, 9)
+DATA_FINAL = date(2028, 12, 9)  # incluída
 
-# Horário inicial, horário final, título, descrição, miniatura
+# Início, fim, título e descrição — conforme a grade da imagem.
 GRADE = [
-    ("00:00", "01:40", "Bob Esponja Calça Quadrada", "As aventuras de Bob Esponja na Fenda do Biquíni.", "bob-esponja.jpg"),
-    ("01:40", "02:55", "O Show do Patrick Estrela", "As aventuras de Patrick Estrela e seus amigos.", "nickelodeon-logo.png"),
-    ("02:55", "04:10", "Kamp Koral", "A turma vive aventuras no acampamento de verão.", "nickelodeon-logo.png"),
-    ("04:10", "05:00", "Henry Danger", "Henry Hart vive aventuras como o herói Kid Danger.", "henry-danger.jpg"),
-    ("05:00", "05:50", "The Thundermans", "Uma família de super-heróis tenta levar uma vida normal.", "thundermans.jpg"),
-    ("05:50", "07:30", "The Loud House", "As confusões e aventuras da família Loud.", "nickelodeon-logo.png"),
-    ("07:30", "08:20", "Os Casagrandes", "Ronnie Anne e sua família vivem aventuras na cidade.", "nickelodeon-logo.png"),
-    ("08:20", "10:00", "Os Padrinhos Mágicos", "Timmy Turner conta com a ajuda de Cosmo e Wanda.", "padrinhos-magicos.jpg"),
-    ("10:00", "10:50", "Bob Esponja Calça Quadrada (Reprise)", "Reprise de episódios de Bob Esponja.", "bob-esponja.jpg"),
-    ("10:50", "12:00", "Kamp Koral (Reprise)", "Reprise de episódios de Kamp Koral.", "nickelodeon-logo.png"),
-    ("12:00", "13:40", "Bob Esponja Calça Quadrada", "As aventuras de Bob Esponja na Fenda do Biquíni.", "bob-esponja.jpg"),
-    ("13:40", "14:55", "O Show do Patrick Estrela", "As aventuras de Patrick Estrela e seus amigos.", "nickelodeon-logo.png"),
-    ("14:55", "16:10", "Kamp Koral", "A turma vive aventuras no acampamento de verão.", "nickelodeon-logo.png"),
-    ("16:10", "17:00", "Henry Danger", "Henry Hart vive aventuras como o herói Kid Danger.", "henry-danger.jpg"),
-    ("17:00", "17:50", "The Thundermans", "Uma família de super-heróis tenta levar uma vida normal.", "thundermans.jpg"),
-    ("17:50", "19:30", "The Loud House", "As confusões e aventuras da família Loud.", "nickelodeon-logo.png"),
-    ("19:30", "20:20", "Os Casagrandes", "Ronnie Anne e sua família vivem aventuras na cidade.", "nickelodeon-logo.png"),
-    ("20:20", "22:00", "Os Padrinhos Mágicos", "Timmy Turner conta com a ajuda de Cosmo e Wanda.", "padrinhos-magicos.jpg"),
-    ("22:00", "22:50", "Bob Esponja Calça Quadrada", "As aventuras de Bob Esponja na Fenda do Biquíni.", "bob-esponja.jpg"),
-    ("22:50", "23:59", "Kamp Koral", "A turma vive aventuras no acampamento de verão.", "nickelodeon-logo.png"),
+    ("00:00", "01:40", "Bob Esponja (Reprise)",
+     "Reprise de Bob Esponja."),
+    ("01:40", "02:55", "O Show do Patrick Estrela (Reprise)",
+     "Reprise de O Show do Patrick Estrela."),
+    ("02:55", "04:10", "Kamp Koral (Reprise)",
+     "Reprise de Kamp Koral."),
+    ("04:10", "05:00", "Henry Danger (Reprise)",
+     "Reprise de Henry Danger."),
+    ("05:00", "05:50", "The Thundermans (Reprise)",
+     "Reprise de The Thundermans."),
+    ("05:50", "07:30", "The Loud House (Reprise)",
+     "Reprise de The Loud House."),
+    ("07:30", "08:20", "Os Casagrandes (Reprise)",
+     "Reprise de Os Casagrandes."),
+    ("08:20", "10:00", "Os Padrinhos Mágicos (Reprise)",
+     "Reprise de Os Padrinhos Mágicos."),
+    ("10:00", "10:50", "Bob Esponja (Reprise)",
+     "Reprise de Bob Esponja."),
+    ("10:50", "12:00", "Kamp Koral (Reprise)",
+     "Reprise de Kamp Koral."),
+    ("12:00", "13:40", "Bob Esponja",
+     "Episódios de Bob Esponja."),
+    ("13:40", "14:55", "O Show do Patrick Estrela",
+     "Episódios de O Show do Patrick Estrela."),
+    ("14:55", "16:10", "Kamp Koral",
+     "Episódios de Kamp Koral."),
+    ("16:10", "17:00", "Henry Danger",
+     "Episódios de Henry Danger."),
+    ("17:00", "17:50", "The Thundermans",
+     "Episódios de The Thundermans."),
+    ("17:50", "19:30", "The Loud House",
+     "Episódios de The Loud House."),
+    ("19:30", "20:20", "Os Casagrandes",
+     "Episódios de Os Casagrandes."),
+    ("20:20", "22:00", "Os Padrinhos Mágicos",
+     "Episódios de Os Padrinhos Mágicos."),
+    ("22:00", "22:50", "Bob Esponja",
+     "Episódios de Bob Esponja."),
+    ("22:50", "23:59", "Kamp Koral",
+     "Episódios de Kamp Koral."),
 ]
 
-def data_xml(dia, horario):
-    h, m = map(int, horario.split(":"))
-    dt = datetime.combine(dia, time(h, m), FUSO)
-    return dt.strftime("%Y%m%d%H%M%S %z")
+def horario_xml(dia, hora):
+    horas, minutos = map(int, hora.split(":"))
+    momento = datetime.combine(dia, time(horas, minutos), FUSO)
+    return momento.strftime("%Y%m%d%H%M%S %z")
 
-tv = ET.Element("tv", {"generator-info-name": "EPG Nickelodeon"})
+tv = ET.Element("tv", {
+    "generator-info-name": "EPG Nickelodeon",
+    "generator-info-url": "https://example.invalid"
+})
 
-for canal_id, nome in [("Nick", "Nick"), ("Nick HD", "Nick HD")]:
+# IDs sem espaços; o nome apresentado no guia continua sendo "Nick HD".
+canais = [
+    ("Nick", "Nick"),
+    ("NickHD", "Nick HD"),
+]
+
+for canal_id, nome in canais:
     canal = ET.SubElement(tv, "channel", {"id": canal_id})
-    ET.SubElement(canal, "display-name").text = nome
+    ET.SubElement(canal, "display-name", {"lang": "pt"}).text = nome
 
-dia = INICIO
-while dia <= FIM:
-    for canal_id in ("Nick", "Nick HD"):
-        for inicio, fim, titulo, descricao, miniatura in GRADE:
+dia = DATA_INICIAL
+while dia <= DATA_FINAL:
+    for canal_id, _nome in canais:
+        for inicio, fim, titulo, descricao in GRADE:
             programa = ET.SubElement(tv, "programme", {
+                "start": horario_xml(dia, inicio),
+                "stop": horario_xml(dia, fim),
                 "channel": canal_id,
-                "start": data_xml(dia, inicio),
-                "stop": data_xml(dia, fim),
             })
             ET.SubElement(programa, "title", {"lang": "pt"}).text = titulo
             ET.SubElement(programa, "desc", {"lang": "pt"}).text = descricao
-            ET.SubElement(programa, "icon", {"src": miniatura})
 
     dia += timedelta(days=1)
 
 ET.indent(tv, space="  ")
-ET.ElementTree(tv).write("nick_epg.xml", encoding="utf-8", xml_declaration=True)
-print("Criado: nick_epg.xml")
+ET.ElementTree(tv).write(
+    "nick_epg.xml",
+    encoding="utf-8",
+    xml_declaration=True
+)
+
+print("Arquivo nick_epg.xml criado.")
 ```
 
-Deixe as imagens na mesma pasta do XML, com esses nomes: `nickelodeon-logo.png`, `bob-esponja.jpg`, `henry-danger.jpg`, `thundermans.jpg` e `padrinhos-magicos.jpg`. Esta grade se repete diariamente; é um modelo, não uma confirmação da programação oficial.
+No XML, os IDs são **`Nick`** e **`NickHD`**; o nome exibido do segundo canal é **Nick HD**. O ID precisa ser igual ao que seu aplicativo/lista usa. Não incluí miniaturas porque o XML precisa de endereços de imagem acessíveis pela internet — os arquivos enviados no chat não viram links automaticamente.
+
+A grade da imagem termina às **23:59**, então fica um minuto sem programa antes do dia seguinte começar à meia-noite.
