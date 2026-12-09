@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://epgontvhdbr.com/,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/vivoplay.xml,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz"
+#EXTM3U url-tvg="http://epgontvhdbr.com/,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/vivoplay.xml,https://raw.githubusercontent.com/limaalef/BrazilTVEPG/refs/heads/main/epg.xml,https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz,https://raw.githubusercontent.com/rafinhafufi145-png/RedeCanaisTV-IPTV-Brasil-2026/refs/heads/main/nickelodeon.xml"
 
 #EXTINF:-1 group-title="CANAIS: CANAL DO USUÁRIO" tvg-logo="https://sanimgcdn.com/u/481046a590814cc8503fa5ae3a233a4a.png",CANAL DO USUÁRIO
 https://videotourl.com/videos/1795103571217-c180cf78-4065-4491-bd85-3e156ce3fc8a.mp4
