@@ -93,8 +93,3 @@ ET.ElementTree(tv).write(
 )
 
 print("Arquivo nick_epg.xml criado.")
-```
-
-No XML, os IDs são **`Nick`** e **`NickHD`**; o nome exibido do segundo canal é **Nick HD**. O ID precisa ser igual ao que seu aplicativo/lista usa. Não incluí miniaturas porque o XML precisa de endereços de imagem acessíveis pela internet — os arquivos enviados no chat não viram links automaticamente.
-
-A grade da imagem termina às **23:59**, então fica um minuto sem programa antes do dia seguinte começar à meia-noite.
